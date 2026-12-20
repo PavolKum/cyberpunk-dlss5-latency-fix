@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 246" width="900" height="246">
+  <rect width="900" height="246" rx="14" fill="#0b101b"/>
+  <rect x="0.75" y="0.75" width="898.5" height="244.5" rx="13.5" fill="none" stroke="#243047" stroke-width="1.5"/>
+
+  <text x="28" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="750">Why Default OptiScaler.ini Feels Sluggish</text>
+  <text x="28" y="54" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5">Hardware PC Latency comparison on identical Preset A 100% visuals (janblade v0.1.42)</text>
+
+  <!-- ROW 1: BROKEN / DEFAULT -->
+  <rect x="28" y="72" width="844" height="70" rx="10" fill="#1a1119" stroke="#f87171" stroke-opacity="0.4"/>
+  <text x="44" y="95" fill="#fca5a5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">DEFAULT INI (REFLEX HIJACKED)</text>
+
+  <rect x="44" y="104" width="130" height="28" rx="6" fill="#1e293b" stroke="#475569"/>
+  <text x="109" y="122" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Cyberpunk 2.51</text>
+
+  <line x1="178" y1="118" x2="212" y2="118" stroke="#f87171" stroke-width="2"/>
+  <polygon points="210,113 220,118 210,123" fill="#f87171"/>
+
+  <rect x="224" y="104" width="276" height="28" rx="6" fill="#3a1620" stroke="#f87171"/>
+  <text x="362" y="122" text-anchor="middle" fill="#fecaca" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">FGOutput=f5low · LowLatency=auto (XeLL)</text>
+
+  <line x1="504" y1="118" x2="538" y2="118" stroke="#f87171" stroke-width="2"/>
+  <polygon points="536,113 546,118 536,123" fill="#f87171"/>
+
+  <rect x="550" y="104" width="306" height="28" rx="6" fill="#2c1219" stroke="#f87171" stroke-opacity="0.65"/>
+  <text x="703" y="122" text-anchor="middle" fill="#f87171" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="800">118–128 ms PCL (+55–66 ms extra lag)</text>
+
+  <!-- ROW 2: FIXED -->
+  <rect x="28" y="156" width="844" height="70" rx="10" fill="#0d1e22" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="44" y="179" fill="#6ee7b7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">FIXED INI (NATIVE STREAMLINE REFLEX + DLSS 5 NR)</text>
+
+  <rect x="44" y="188" width="130" height="28" rx="6" fill="#1e293b" stroke="#475569"/>
+  <text x="109" y="206" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Cyberpunk 2.51</text>
+
+  <line x1="178" y1="202" x2="212" y2="202" stroke="#22d3ee" stroke-width="2"/>
+  <polygon points="210,197 220,202 210,207" fill="#22d3ee"/>
+
+  <rect x="224" y="188" width="276" height="28" rx="6" fill="#0e313d" stroke="#22d3ee"/>
+  <text x="362" y="206" text-anchor="middle" fill="#a5f3fc" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">FGOutput=nofg · Native Reflex + DLSS 5</text>
+
+  <line x1="504" y1="202" x2="538" y2="202" stroke="#34d399" stroke-width="2"/>
+  <polygon points="536,197 546,202 536,207" fill="#34d399"/>
+
+  <rect x="550" y="188" width="306" height="28" rx="6" fill="#0d2f28" stroke="#34d399"/>
+  <text x="703" y="206" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="800">48–52 ms PCL (within 0.1 ms of vanilla PT 3×)</text>
+</svg>
