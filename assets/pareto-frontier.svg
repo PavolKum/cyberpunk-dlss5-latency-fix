@@ -1,103 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
-  <rect width="900" height="380" rx="14" fill="#0b101b"/>
-  <rect x="0.75" y="0.75" width="898.5" height="378.5" rx="13.5" fill="none" stroke="#243047" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340">
+  <rect width="900" height="340" rx="14" fill="#0b101b"/>
+  <rect x="0.75" y="0.75" width="898.5" height="338.5" rx="13.5" fill="none" stroke="#243047" stroke-width="1.5"/>
 
-  <text x="28" y="34" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="750">Optimization Frontier — Latency vs. Real Engine FPS (RTX 5070 Ti · 3440×1440)</text>
-  <text x="28" y="54" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5">Left &amp; up is better: lower hardware PC Latency (ms) and higher Real Engine FPS (Displayed FPS noted)</text>
+  <text x="32" y="36" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="750">From Sluggish Default to 144 Hz Sweet Spot</text>
+  <text x="32" y="56" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">Left &amp; up is better — lower hardware PC Latency (ms) and higher Real Engine FPS</text>
 
-  <!-- Plot Area: x in [42..135] -> [74..864] (W=790); y in [28..55] -> [314..74] (H=240) -->
-  <!-- Sweet Spot Box: x=[42..55] -> [74..184.4], y=[44..55] -> [171.8..74] -->
-  <rect x="74" y="74" width="110.4" height="97.8" rx="6" fill="#34d399" fill-opacity="0.11" stroke="#34d399" stroke-opacity="0.35" stroke-dasharray="4,3"/>
-  <text x="82" y="90" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">144 Hz Sweet Spot</text>
-  <text x="82" y="103" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="9.5">≤55 ms · ≥44 FPS</text>
+  <!-- Plot Area: x in [40..135] -> [76..860] (W=784); y in [28..54] -> [276..76] (H=200) -->
+  <!-- Sweet Spot: x=[40..55] -> [76..199.8], y=[44..54] -> [152.9..76] -->
+  <rect x="76" y="76" width="123.8" height="76.9" rx="6" fill="#34d399" fill-opacity="0.11" stroke="#34d399" stroke-opacity="0.35" stroke-dasharray="4,3"/>
+  <text x="86" y="93" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">144 Hz Sweet Spot</text>
 
-  <!-- Vertical Grid (ms): 45, 60, 75, 90, 105, 120, 135 -->
-  <g stroke="#334155" stroke-opacity="0.45" stroke-dasharray="3,3" stroke-width="1">
-    <line x1="99.5" y1="74" x2="99.5" y2="314"/>
-    <line x1="226.9" y1="74" x2="226.9" y2="314"/>
-    <line x1="354.3" y1="74" x2="354.3" y2="314"/>
-    <line x1="481.7" y1="74" x2="481.7" y2="314"/>
-    <line x1="609.2" y1="74" x2="609.2" y2="314"/>
-    <line x1="736.6" y1="74" x2="736.6" y2="314"/>
-    <line x1="864.0" y1="74" x2="864.0" y2="314"/>
+  <!-- Vertical Grid: 45, 60, 75, 90, 105, 120, 135 -->
+  <g stroke="#334155" stroke-opacity="0.4" stroke-dasharray="3,3" stroke-width="1">
+    <line x1="117.3" y1="76" x2="117.3" y2="276"/>
+    <line x1="241.1" y1="76" x2="241.1" y2="276"/>
+    <line x1="364.8" y1="76" x2="364.8" y2="276"/>
+    <line x1="488.6" y1="76" x2="488.6" y2="276"/>
+    <line x1="612.4" y1="76" x2="612.4" y2="276"/>
+    <line x1="736.2" y1="76" x2="736.2" y2="276"/>
+    <line x1="860.0" y1="76" x2="860.0" y2="276"/>
   </g>
-  <!-- Horizontal Grid (FPS): 30, 35, 40, 45, 50, 55 -->
-  <g stroke="#334155" stroke-opacity="0.45" stroke-dasharray="3,3" stroke-width="1">
-    <line x1="74" y1="296.2" x2="864" y2="296.2"/>
-    <line x1="74" y1="251.8" x2="864" y2="251.8"/>
-    <line x1="74" y1="207.3" x2="864" y2="207.3"/>
-    <line x1="74" y1="162.9" x2="864" y2="162.9"/>
-    <line x1="74" y1="118.4" x2="864" y2="118.4"/>
-    <line x1="74" y1="74.0" x2="864" y2="74.0"/>
+  <!-- Horizontal Grid: 30, 35, 40, 45, 50 -->
+  <g stroke="#334155" stroke-opacity="0.4" stroke-dasharray="3,3" stroke-width="1">
+    <line x1="76" y1="260.6" x2="860" y2="260.6"/>
+    <line x1="76" y1="222.2" x2="860" y2="222.2"/>
+    <line x1="76" y1="183.7" x2="860" y2="183.7"/>
+    <line x1="76" y1="145.2" x2="860" y2="145.2"/>
+    <line x1="76" y1="106.8" x2="860" y2="106.8"/>
   </g>
 
   <!-- Axes -->
-  <line x1="74" y1="314" x2="864" y2="314" stroke="#64748b" stroke-width="1.2"/>
-  <line x1="74" y1="74" x2="74" y2="314" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="76" y1="276" x2="860" y2="276" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="76" y1="76" x2="76" y2="276" stroke="#64748b" stroke-width="1.2"/>
 
   <!-- X Labels -->
   <g fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11" text-anchor="middle">
-    <text x="99.5" y="331">45 ms</text>
-    <text x="226.9" y="331">60 ms</text>
-    <text x="354.3" y="331">75 ms</text>
-    <text x="481.7" y="331">90 ms</text>
-    <text x="609.2" y="331">105 ms</text>
-    <text x="736.6" y="331">120 ms</text>
-    <text x="864.0" y="331">135 ms</text>
-    <text x="469" y="352" fill="#cbd5e1" font-weight="600">NVIDIA Reflex Hardware PC Latency — Mean (ms) [Lower is Better]</text>
+    <text x="117.3" y="294">45 ms</text>
+    <text x="241.1" y="294">60 ms</text>
+    <text x="364.8" y="294">75 ms</text>
+    <text x="488.6" y="294">90 ms</text>
+    <text x="612.4" y="294">105 ms</text>
+    <text x="736.2" y="294">120 ms</text>
+    <text x="860.0" y="294">135 ms</text>
+    <text x="468" y="318" fill="#cbd5e1" font-weight="600">Hardware PC Latency — Mean (ms) [Lower is Better]</text>
   </g>
 
   <!-- Y Labels -->
   <g fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11" text-anchor="end">
-    <text x="65" y="300">30</text>
-    <text x="65" y="256">35</text>
-    <text x="65" y="211">40</text>
-    <text x="65" y="167">45</text>
-    <text x="65" y="122">50</text>
-    <text x="65" y="78">55</text>
+    <text x="66" y="264">30</text>
+    <text x="66" y="226">35</text>
+    <text x="66" y="187">40</text>
+    <text x="66" y="149">45</text>
+    <text x="66" y="110">50</text>
   </g>
-  <text x="22" y="194" text-anchor="middle" transform="rotate(-90 22 194)" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Real Engine FPS [Higher is Better]</text>
+  <text x="24" y="176" text-anchor="middle" transform="rotate(-90 24 176)" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="600">Real Engine FPS</text>
 
-  <!-- Progression Path: Default(802.5,284.0) -> ReflexFixed(330.6,288.9) -> NVFP4 Bal(220.7,224.8) -> PT NVFP4 Perf 3x(149.7,159.1) -> RT Psycho Winner(125.2,129.6) -->
-  <path d="M802.5,284.0 L330.6,288.9 L220.7,224.8 L149.7,159.1 L125.2,129.6" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5,4" opacity="0.75"/>
+  <!-- Clean 3-step progression: Default(800.2,249.9) -> Fixed(341.8,254.3) -> Tuned(142.3,116.4) -->
+  <path d="M800.2,249.9 L341.8,254.3 L142.3,116.4" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-dasharray="6,4" opacity="0.8"/>
 
-  <!-- Point 1: Out-of-Box Default INI (127.76, 31.38) -> (802.5, 284.0) -->
-  <circle cx="802.5" cy="284.0" r="10" fill="#f87171" fill-opacity="0.2"/>
-  <circle cx="802.5" cy="284.0" r="6" fill="#f87171" stroke="#0b101b" stroke-width="1.5"/>
-  <text x="790" y="264" text-anchor="end" fill="#fca5a5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700">Default INI (Out of Box)</text>
-  <text x="790" y="278" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">127.8 ms · 31.4 real / 140 disp FPS</text>
+  <!-- 1. Default INI (127.76, 31.38) -> (800.2, 249.9) -->
+  <circle cx="800.2" cy="249.9" r="11" fill="#f87171" fill-opacity="0.22"/>
+  <circle cx="800.2" cy="249.9" r="6.5" fill="#f87171" stroke="#0b101b" stroke-width="1.6"/>
+  <text x="786" y="228" text-anchor="end" fill="#fca5a5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="750">1. Default INI (Out of Box)</text>
+  <text x="786" y="244" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11">127.8 ms · 140 disp FPS</text>
 
-  <!-- Point 2: Reflex-Fixed A 100% (72.21, 30.82) -> (330.6, 288.9) -->
-  <circle cx="330.6" cy="288.9" r="6" fill="#f59e0b" stroke="#0b101b" stroke-width="1.5"/>
-  <text x="344" y="286" fill="#fcd34d" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700">After 4-Line Reflex Fix</text>
-  <text x="344" y="300" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">72.2 ms (−55.6 ms!) · 154 disp FPS</text>
+  <!-- 2. After 4-Line Fix (72.21, 30.82) -> (341.8, 254.3) -->
+  <circle cx="341.8" cy="254.3" r="6.5" fill="#f59e0b" stroke="#0b101b" stroke-width="1.6"/>
+  <text x="358" y="250" fill="#fcd34d" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="750">2. After 4-Line Reflex Fix</text>
+  <text x="358" y="266" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11">72.2 ms (−55.6 ms) · 154 disp FPS</text>
 
-  <!-- Point 3: NVFP4 A 75% Spatial Balanced (59.27, 38.04) -> (220.7, 224.8) -->
-  <circle cx="220.7" cy="224.8" r="5.5" fill="#34d399" stroke="#0b101b" stroke-width="1.5"/>
-  <text x="234" y="224" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">PT + NVFP4 A 75% Spatial (Balanced)</text>
-  <text x="234" y="237" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10">59.3 ms · 38.0 real / 152 disp FPS</text>
+  <!-- 3. Best 144 Hz Tuned DLSS 5 (48.03, 48.75) -> (142.3, 116.4) -->
+  <circle cx="142.3" cy="116.4" r="13" fill="#34d399" fill-opacity="0.26"/>
+  <circle cx="142.3" cy="116.4" r="7" fill="#34d399" stroke="#f8fafc" stroke-width="1.8"/>
+  <text x="218" y="138" fill="#6ee7b7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="800">3. ★ Best 144 Hz DLSS 5 (RT Psycho + NVFP4 A 75% 3×)</text>
+  <text x="218" y="154" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="11">48.0 ms · 48.8 real / 146 disp FPS</text>
+  <line x1="152" y1="120" x2="212" y2="136" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.3"/>
 
-  <!-- Point 4: PT + NVFP4 A 75% Perf 3x (50.91, 45.43) -> (149.7, 159.1) -->
-  <circle cx="149.7" cy="159.1" r="5.5" fill="#34d399" stroke="#0b101b" stroke-width="1.5"/>
-  <text x="166" y="166" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">PT + NVFP4 A 75% (Perf 3×)</text>
-  <text x="166" y="179" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10">50.9 ms · 45.4 real / 136 disp FPS</text>
-
-  <!-- Point 5: PT + Preset B 75% Perf Dyn (48.64, 48.85) -> (130.4, 128.7) -->
-  <circle cx="130.4" cy="128.7" r="5.5" fill="#a78bfa" stroke="#0b101b" stroke-width="1.5"/>
-  <text x="200" y="114" fill="#c4b5fd" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">PT + Preset B 75% (Perf Dyn 144)</text>
-  <text x="200" y="127" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10">48.6 ms · 48.9 real / 146 disp FPS</text>
-  <line x1="136" y1="127" x2="195" y2="117" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1"/>
-
-  <!-- Point 6: Best 144 Hz Combat-First Winner: RT Psycho + NVFP4 A 75% Spatial 3x (48.03, 48.75) -> (125.2, 129.6) -->
-  <circle cx="125.2" cy="129.6" r="12" fill="#34d399" fill-opacity="0.26"/>
-  <circle cx="125.2" cy="129.6" r="6.5" fill="#34d399" stroke="#f8fafc" stroke-width="1.8"/>
-  <text x="200" y="143" fill="#6ee7b7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800">★ Best 144 Hz: RT Psycho + NVFP4 A 75% 3×</text>
-  <text x="200" y="156" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10.5">48.0 ms · 48.8 real / 146 disp FPS</text>
-  <line x1="133" y1="133" x2="195" y2="143" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.2"/>
-
-  <!-- Point 7: Vanilla Stock Path Tracing 3x (47.90, 50.94) -> (124.1, 110.1) -->
-  <circle cx="124.1" cy="110.1" r="6" fill="#60a5fa" stroke="#0b101b" stroke-width="1.5"/>
-  <text x="200" y="87" fill="#93c5fd" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="700">Vanilla Path Tracing 3× (No DLSS 5)</text>
-  <text x="200" y="100" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10">47.9 ms · 50.9 real / 153 disp FPS</text>
-  <line x1="130" y1="108" x2="195" y2="91" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1"/>
+  <!-- 4. Vanilla Reference (47.90, 50.94) -> (141.2, 99.5) -->
+  <circle cx="141.2" cy="99.5" r="6" fill="#60a5fa" stroke="#0b101b" stroke-width="1.6"/>
+  <text x="218" y="96" fill="#93c5fd" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="700">Vanilla Path Tracing 3× (No DLSS 5)</text>
+  <text x="218" y="111" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">47.9 ms · 50.9 real / 153 disp FPS</text>
+  <line x1="150" y1="99" x2="212" y2="96" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.2"/>
 </svg>
