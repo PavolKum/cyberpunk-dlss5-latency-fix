@@ -1,0 +1,7 @@
+{
+  "name": "stock_current",
+  "category": "stock_dlss45",
+  "description": "Current UserSettings.json unmodified (baseline verification after Steam build 27201887 update)",
+  "user_settings": {},
+  "optiscaler": {}
+}

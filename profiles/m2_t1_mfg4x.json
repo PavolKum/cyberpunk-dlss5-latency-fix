@@ -1,0 +1,16 @@
+{
+  "name": "m2_t1_mfg4x",
+  "category": "stock_dlss45",
+  "description": "Stock baseline: Transformer + Balanced + PT ON + RR ON + MFG 4x + Reflex Enabled",
+  "user_settings": {
+    "DLSS_BackendPreset": "Transformer",
+    "DLSS": {"value": "Balanced", "index": 3},
+    "DLSS_D": true,
+    "RayTracedPathTracing": true,
+    "FrameGeneration": {"value": "DLSS", "index": 1},
+    "DLSSFrameGen": true,
+    "DLSS_MultiFrameGeneration": {"value": "x4", "index": 3},
+    "ReflexMode": "Enabled"
+  },
+  "optiscaler": {}
+}

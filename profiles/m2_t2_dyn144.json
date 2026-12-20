@@ -1,0 +1,17 @@
+{
+  "name": "m2_t2_dyn144",
+  "category": "stock_dlss45",
+  "description": "DLSS 4.5 Transformer2 + Balanced + PT ON + RR ON + Dynamic MFG 144 Hz + Reflex Enabled",
+  "user_settings": {
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {"value": "Balanced", "index": 3},
+    "DLSS_D": true,
+    "RayTracedPathTracing": true,
+    "FrameGeneration": {"value": "DLSS", "index": 1},
+    "DLSSFrameGen": true,
+    "DLSS_MultiFrameGeneration": {"value": "Dynamic", "index": 0},
+    "DLSS_DynamicMultiFrameGeneration_TargetFPS": {"value": "144", "index": 1},
+    "ReflexMode": "Enabled"
+  },
+  "optiscaler": {}
+}

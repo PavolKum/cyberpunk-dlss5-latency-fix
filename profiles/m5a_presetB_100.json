@@ -1,0 +1,52 @@
+{
+  "name": "m5a_presetB_100",
+  "category": "nvidia_nr",
+  "description": "NVIDIA 310.9.16 Preset B (small model) 100% + VitEvery=2",
+  "user_settings": {
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {
+      "value": "Balanced",
+      "index": 3
+    },
+    "DLSS_D": true,
+    "RayTracedPathTracing": true,
+    "FrameGeneration": {
+      "value": "Off",
+      "index": 0
+    },
+    "DLSSFrameGen": false,
+    "ReflexMode": "Enabled"
+  },
+  "optiscaler": {
+    "Log": {
+      "LogLevel": 2,
+      "LogToFile": "true"
+    },
+    "FrameGen": {
+      "FGInput": "nofg",
+      "FGOutput": "nofg"
+    },
+    "XeFG": {
+      "LowLatencyOutput": "reflex"
+    },
+    "Framerate": {
+      "LowLatencyInput": "game"
+    },
+    "Spoofing": {
+      "StreamlineSpoofing": "false"
+    },
+    "DlssNr": {
+      "Enabled": "true",
+      "Preset": 2,
+      "WorkingScale": 1.0,
+      "Passes": 1,
+      "VitEvery": 2,
+      "SpatialCompression": "false",
+      "DetailReuse": "false",
+      "EditCache": "false",
+      "KernelSet": "auto",
+      "FrameStats": "false",
+      "KernelProfile": "false"
+    }
+  }
+}

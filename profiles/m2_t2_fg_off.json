@@ -1,0 +1,15 @@
+{
+  "name": "m2_t2_fg_off",
+  "category": "stock_dlss45",
+  "description": "DLSS 4.5 Transformer2 + Balanced + PT ON + RR ON + Frame Gen OFF (true native real FPS & latency floor)",
+  "user_settings": {
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {"value": "Balanced", "index": 3},
+    "DLSS_D": true,
+    "RayTracedPathTracing": true,
+    "FrameGeneration": {"value": "Off", "index": 0},
+    "DLSSFrameGen": false,
+    "ReflexMode": "Enabled"
+  },
+  "optiscaler": {}
+}

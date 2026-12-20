@@ -1,0 +1,36 @@
+{
+  "name": "m4_reflex_fix_presetA_100_dyn144",
+  "category": "nvidia_nr",
+  "description": "M4 Latency Fix Test: Disable OptiScaler f5low/XeLL hijacking on NVIDIA Preset A 100% + Dynamic MFG 144 + Reflex Boost",
+  "user_settings": {
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {"value": "Balanced", "index": 3},
+    "DLSS_D": true,
+    "RayTracedPathTracing": true,
+    "FrameGeneration": {"value": "DLSS", "index": 1},
+    "DLSSFrameGen": true,
+    "DLSS_MultiFrameGeneration": {"value": "Dynamic", "index": 0},
+    "DLSS_DynamicMultiFrameGeneration_TargetFPS": {"value": "144", "index": 1},
+    "ReflexMode": "Enabled + Boost"
+  },
+  "optiscaler": {
+    "Log": {"LogLevel": 2, "LogToFile": "true"},
+    "FrameGen": {"FGInput": "nofg", "FGOutput": "nofg"},
+    "XeFG": {"LowLatencyOutput": "reflex"},
+    "Framerate": {"LowLatencyInput": "game"},
+    "Spoofing": {"StreamlineSpoofing": "false"},
+    "DlssNr": {
+      "Enabled": "true",
+      "Preset": 1,
+      "WorkingScale": 1.0,
+      "Passes": 1,
+      "VitEvery": 1,
+      "SpatialCompression": "false",
+      "DetailReuse": "false",
+      "EditCache": "false",
+      "KernelSet": "auto",
+      "FrameStats": "false",
+      "KernelProfile": "false"
+    }
+  }
+}

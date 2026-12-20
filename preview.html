@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyberpunk 2077 DLSS 5 — 4-Line Reflex Latency Fix</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --card: #121826;
+    --border: #243047;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --green: #34d399;
+    --amber: #f59e0b;
+    --cyan: #22d3ee;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 14px;
+    line-height: 1.55;
+    padding: 24px 18px 44px;
+  }
+  .wrap { max-width: 840px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+  .hero {
+    background: linear-gradient(135deg, #131c2e, #1a1529);
+    border: 1px solid rgba(34,211,238,0.35);
+    border-radius: 12px;
+    padding: 20px 22px;
+  }
+  .hero h1 { font-size: 21px; font-weight: 750; color: #f8fafc; margin-bottom: 6px; }
+  .hero p { color: var(--muted); font-size: 13.5px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .kpi .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; }
+  .kpi .val { font-size: 23px; font-weight: 750; margin-top: 3px; color: var(--green); }
+  .kpi .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .panel h2 { font-size: 15px; font-weight: 700; margin-bottom: 4px; color: #f8fafc; }
+  .panel-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+  pre {
+    background: #080c14;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 12.5px;
+    color: #bae6fd;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 600; font-size: 11.5px; text-transform: uppercase; }
+  tr.hl td { background: rgba(52,211,153,0.08); font-weight: 600; }
+  .note {
+    background: rgba(245,158,11,0.09);
+    border: 1px solid rgba(245,158,11,0.32);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: #fde68a;
+    font-size: 12.5px;
+  }
+  svg { display: block; width: 100%; }
+  .grid-line { stroke: rgba(148,163,184,0.16); stroke-dasharray: 3,3; stroke-width: 1; }
+  .axis-line { stroke: rgba(148,163,184,0.35); stroke-width: 1; }
+  .axis-lbl { fill: #94a3b8; font-size: 10.5px; font-family: ui-monospace, Consolas, monospace; }
+  .pt-lbl { fill: #f1f5f9; font-size: 10.5px; font-weight: 600; }
+  .pt-sub { fill: #94a3b8; font-size: 9.5px; font-family: ui-monospace, Consolas, monospace; }
+  .arrow-path { fill: none; stroke: #38bdf8; stroke-width: 1.5; stroke-dasharray: 4,3; opacity: 0.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <h1>Fix 55–66 ms of Hidden Input Lag in Cyberpunk 2077 DLSS 5</h1>
+    <p>4-line OptiScaler.ini fix + RTX 5070 Ti 144 Hz tuning · Measured via NVIDIA FrameView hardware PC Latency (3440×1440, Cyberpunk 2.51)</p>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi">
+      <div class="lbl">Frame Gen Off</div>
+      <div class="val">−66.2 ms</div>
+      <div class="sub">118.3 → 52.1 ms latency</div>
+    </div>
+    <div class="kpi">
+      <div class="lbl">Dynamic MFG 144</div>
+      <div class="val">−55.6 ms</div>
+      <div class="sub">127.8 → 72.2 ms · +13.8 FPS</div>
+    </div>
+    <div class="kpi">
+      <div class="lbl">Best 144 Hz Setup</div>
+      <div class="val">48.0 ms</div>
+      <div class="sub">48.8 real / 146 disp FPS</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>1. The 4-Line OptiScaler.ini Fix</h2>
+    <div class="panel-sub">Stops OptiScaler from hijacking NVIDIA Reflex via f5low / XeLL spoofing — zero visual change</div>
+<pre>[FrameGen]
+FGInput=nofg
+FGOutput=nofg
+
+[XeFG]
+LowLatencyOutput=reflex
+
+[Framerate]
+LowLatencyInput=game
+
+[Spoofing]
+StreamlineSpoofing=false</pre>
+  </div>
+
+  <div class="panel">
+    <h2>2. Latency vs. Real Engine FPS (RTX 5070 Ti · 3440×1440)</h2>
+    <div class="panel-sub">Left &amp; up is better: lower hardware PC Latency (ms) and higher Real FPS</div>
+    <svg id="scatter" viewBox="0 0 720 300" height="300"></svg>
+  </div>
+
+  <div class="panel">
+    <h2>3. Key Numbers at a Glance</h2>
+    <div class="panel-sub">Single-run sweeps (N=1) · Hardware MsPCLatency + Cyberpunk frames.csv</div>
+    <table>
+      <thead>
+        <tr><th>Setup</th><th>Real FPS</th><th>Disp FPS</th><th>Mean Latency</th><th>P95 Latency</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Default INI · Preset A 100% (FG Off)</td><td>38.1</td><td>38.1</td><td>118.3 ms</td><td>129 ms</td></tr>
+        <tr class="hl"><td>Fixed INI · Preset A 100% (FG Off)</td><td>37.5</td><td>37.5</td><td>52.1 ms</td><td>57 ms</td></tr>
+        <tr><td>Default INI · Preset A 100% (Dyn 144)</td><td>31.4</td><td>140.2</td><td>127.8 ms</td><td>150 ms</td></tr>
+        <tr class="hl"><td>Fixed INI · Preset A 100% (Dyn 144)</td><td>30.8</td><td>154.0</td><td>72.2 ms</td><td>89 ms</td></tr>
+        <tr class="hl"><td>Best 144 Hz · RT Psycho + NVFP4 A 75% Spatial 3×</td><td>48.8</td><td>146.2</td><td>48.0 ms</td><td>59 ms</td></tr>
+        <tr><td>Vanilla Stock Reference · Path Tracing 3× (No DLSS 5)</td><td>50.9</td><td>152.7</td><td>47.9 ms</td><td>58 ms</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>Honest scope (N=1):</strong> All 34 runs in <code>results.tsv</code> are single passes without synchronized 1:1 visual crops yet. The 55–66 ms Reflex fix is a structural pipeline win; fine preset rankings await an N=3 repeat sweep.
+  </div>
+</div>
+
+<script>
+(function() {
+  const ns = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, text) {
+    const e = document.createElementNS(ns, tag);
+    for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, v);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  const svg = document.getElementById("scatter");
+  const m = { l: 48, r: 24, t: 16, b: 36 };
+  const W = 720 - m.l - m.r, H = 300 - m.t - m.b;
+  const xMin = 42, xMax = 135, yMin = 28, yMax = 55;
+  const sx = x => m.l + ((x - xMin) / (xMax - xMin)) * W;
+  const sy = y => m.t + (1 - (y - yMin) / (yMax - yMin)) * H;
+
+  svg.appendChild(el("rect", {
+    x: sx(42), y: sy(55),
+    width: sx(55) - sx(42), height: sy(44) - sy(55),
+    fill: "#34d399", opacity: "0.09", rx: "4"
+  }));
+  svg.appendChild(el("text", { x: sx(42.8), y: sy(53.7), class: "pt-sub", fill: "#34d399" }, "Sweet Spot (≤55 ms, ≥44 Real FPS)"));
+
+  for (let x = 45; x <= 135; x += 15) {
+    svg.appendChild(el("line", { x1: sx(x), y1: m.t, x2: sx(x), y2: m.t + H, class: "grid-line" }));
+    svg.appendChild(el("text", { x: sx(x), y: m.t + H + 16, "text-anchor": "middle", class: "axis-lbl" }, x + " ms"));
+  }
+  for (let y = 30; y <= 55; y += 5) {
+    svg.appendChild(el("line", { x1: m.l, y1: sy(y), x2: m.l + W, y2: sy(y), class: "grid-line" }));
+    svg.appendChild(el("text", { x: m.l - 8, y: sy(y) + 4, "text-anchor": "end", class: "axis-lbl" }, y));
+  }
+  svg.appendChild(el("line", { x1: m.l, y1: m.t + H, x2: m.l + W, y2: m.t + H, class: "axis-line" }));
+  svg.appendChild(el("line", { x1: m.l, y1: m.t, x2: m.l, y2: m.t + H, class: "axis-line" }));
+  svg.appendChild(el("text", { x: m.l + W / 2, y: 294, "text-anchor": "middle", class: "axis-lbl" }, "Hardware PC Latency — Mean (ms) [Lower is Better]"));
+  svg.appendChild(el("text", { x: 14, y: m.t + H / 2, "text-anchor": "middle", transform: `rotate(-90 14 ${m.t + H / 2})`, class: "axis-lbl" }, "Real Engine FPS [Higher is Better]"));
+
+  const pts = [
+    { x: 127.76, y: 31.38, lbl: "Default INI (Out of Box)", sub: "140 disp FPS · 127.8 ms", c: "#f87171", dx: -8, dy: -12, anc: "end" },
+    { x: 72.21, y: 30.82, lbl: "After 4-Line Reflex Fix", sub: "154 disp FPS · −55.6 ms", c: "#f59e0b", dx: 10, dy: 4, anc: "start" },
+    { x: 50.91, y: 45.43, lbl: "PT + NVFP4 A 75% (Perf 3×)", sub: "136 disp FPS · 50.9 ms", c: "#34d399", dx: 10, dy: 12, anc: "start" },
+    { x: 48.03, y: 48.75, lbl: "Best 144 Hz (RT Psycho + NVFP4 A 75%)", sub: "146 disp FPS · 48.0 ms", c: "#34d399", dx: 10, dy: 12, anc: "start", star: true },
+    { x: 47.90, y: 50.94, lbl: "Vanilla Path Tracing 3× (No DLSS 5)", sub: "153 disp FPS · 47.9 ms", c: "#60a5fa", dx: 10, dy: -10, anc: "start" }
+  ];
+
+  const d = [pts[0], pts[1], pts[2], pts[3]].map((p, i) => (i === 0 ? "M" : "L") + sx(p.x).toFixed(1) + "," + sy(p.y).toFixed(1)).join(" ");
+  svg.appendChild(el("path", { d, class: "arrow-path" }));
+
+  for (const p of pts) {
+    const cx = sx(p.x), cy = sy(p.y);
+    if (p.star) svg.appendChild(el("circle", { cx, cy, r: 9.5, fill: p.c, opacity: "0.24" }));
+    svg.appendChild(el("circle", { cx, cy, r: p.star ? 5.5 : 4.5, fill: p.c, stroke: "#0b0f17", "stroke-width": 1.3 }));
+    svg.appendChild(el("text", { x: cx + p.dx, y: cy + p.dy, "text-anchor": p.anc, class: "pt-lbl" }, p.lbl));
+    svg.appendChild(el("text", { x: cx + p.dx, y: cy + p.dy + 11, "text-anchor": p.anc, class: "pt-sub" }, p.sub));
+  }
+})();
+</script>
+</body>
+</html>

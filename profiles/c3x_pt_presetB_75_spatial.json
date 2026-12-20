@@ -1,0 +1,69 @@
+{
+  "name": "c3x_pt_presetB_75_spatial",
+  "category": "nvidia_nr",
+  "description": "PT + Balanced + Fixed 3x + NVIDIA Preset B 75% Spatial Cinematic",
+  "user_settings": {
+    "WindowMode": {
+      "value": "BorderlessWindowed",
+      "index": 1
+    },
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {
+      "value": "Balanced",
+      "index": 3
+    },
+    "DLSS_D": true,
+    "RayTracing": false,
+    "RayTracedPathTracing": true,
+    "RayTracedLighting": "Psycho",
+    "FrameGeneration": {
+      "value": "DLSS",
+      "index": 1
+    },
+    "DLSSFrameGen": true,
+    "DLSS_MultiFrameGeneration": {
+      "value": "x3",
+      "index": 2
+    },
+    "ReflexMode": "Enabled + Boost"
+  },
+  "optiscaler": {
+    "Log": {
+      "LogLevel": 2,
+      "LogToFile": "true"
+    },
+    "FrameGen": {
+      "FGInput": "nofg",
+      "FGOutput": "nofg"
+    },
+    "XeFG": {
+      "LowLatencyOutput": "reflex"
+    },
+    "Framerate": {
+      "LowLatencyInput": "game"
+    },
+    "Spoofing": {
+      "StreamlineSpoofing": "false"
+    },
+    "DlssNr": {
+      "Enabled": "true",
+      "Preset": 2,
+      "Style": 2,
+      "WorkingScale": 0.75,
+      "Passes": 1,
+      "Intensity": 1.2,
+      "LocalStructure": 1.2,
+      "LocalTone": 1.1,
+      "TransferStrength": 1.0,
+      "ColourStrength": 1.0,
+      "AutoMask": "true",
+      "VitEvery": 2,
+      "SpatialCompression": "true",
+      "DetailReuse": "false",
+      "EditCache": "false",
+      "KernelSet": "auto",
+      "FrameStats": "false",
+      "KernelProfile": "false"
+    }
+  }
+}

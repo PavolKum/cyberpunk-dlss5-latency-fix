@@ -1,0 +1,38 @@
+{
+  "name": "m5b_ref_A100_perf_dyn144",
+  "category": "nvidia_nr",
+  "description": "Shared-settings Reference: NVIDIA Preset A 100%, VitEvery=1, DLSS Performance Transformer2, PT + RR, BorderlessWindowed, Dynamic MFG 144, Reflex Boost",
+  "user_settings": {
+    "WindowMode": {"value": "BorderlessWindowed", "index": 1},
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {"value": "Performance", "index": 4},
+    "DLSS_D": true,
+    "RayTracing": false,
+    "RayTracedPathTracing": true,
+    "FrameGeneration": {"value": "DLSS", "index": 1},
+    "DLSSFrameGen": true,
+    "DLSS_MultiFrameGeneration": {"value": "Dynamic", "index": 0},
+    "DLSS_DynamicMultiFrameGeneration_TargetFPS": {"value": "144", "index": 1},
+    "ReflexMode": "Enabled + Boost"
+  },
+  "optiscaler": {
+    "Log": {"LogLevel": 2, "LogToFile": "true"},
+    "FrameGen": {"FGInput": "nofg", "FGOutput": "nofg"},
+    "XeFG": {"LowLatencyOutput": "reflex"},
+    "Framerate": {"LowLatencyInput": "game"},
+    "Spoofing": {"StreamlineSpoofing": "false"},
+    "DlssNr": {
+      "Enabled": "true",
+      "Preset": 1,
+      "WorkingScale": 1.0,
+      "Passes": 1,
+      "VitEvery": 1,
+      "SpatialCompression": "false",
+      "DetailReuse": "false",
+      "EditCache": "false",
+      "KernelSet": "auto",
+      "FrameStats": "false",
+      "KernelProfile": "false"
+    }
+  }
+}

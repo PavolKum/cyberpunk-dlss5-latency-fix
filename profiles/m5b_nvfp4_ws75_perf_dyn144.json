@@ -1,0 +1,62 @@
+{
+  "name": "m5b_nvfp4_ws75_perf_dyn144",
+  "category": "nvfp4_nr",
+  "description": "NVFP4 Preset A 75% + DLSS Performance + PT + Dyn144",
+  "user_settings": {
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {
+      "value": "Performance",
+      "index": 4
+    },
+    "DLSS_D": true,
+    "RayTracing": false,
+    "RayTracedPathTracing": true,
+    "RayTracedLighting": "Psycho",
+    "FrameGeneration": {
+      "value": "DLSS",
+      "index": 1
+    },
+    "DLSSFrameGen": true,
+    "DLSS_MultiFrameGeneration": {
+      "value": "Dynamic",
+      "index": 0
+    },
+    "DLSS_DynamicMultiFrameGeneration_TargetFPS": {
+      "value": "144",
+      "index": 1
+    },
+    "ReflexMode": "Enabled + Boost"
+  },
+  "optiscaler": {
+    "Log": {
+      "LogLevel": 2,
+      "LogToFile": "true"
+    },
+    "FrameGen": {
+      "FGInput": "nofg",
+      "FGOutput": "nofg"
+    },
+    "XeFG": {
+      "LowLatencyOutput": "reflex"
+    },
+    "Framerate": {
+      "LowLatencyInput": "game"
+    },
+    "Spoofing": {
+      "StreamlineSpoofing": "false"
+    },
+    "DlssNr": {
+      "Enabled": "true",
+      "Preset": 1,
+      "WorkingScale": 0.75,
+      "Passes": 1,
+      "VitEvery": 2,
+      "SpatialCompression": "false",
+      "DetailReuse": "false",
+      "EditCache": "false",
+      "KernelSet": "NVFP4 (RTX 50)",
+      "FrameStats": "false",
+      "KernelProfile": "false"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "m3_nr_nvidia_presetA_100_fgoff",
+  "category": "nvidia_nr",
+  "description": "M3/M4 Reference Q1: Genuine NVIDIA DLSS 5 Preset A (full main model), WorkingScale=1.0, Post-SR, FG Off, KernelProfile+FrameStats ON",
+  "user_settings": {
+    "DLSS_BackendPreset": "Transformer2",
+    "DLSS": {"value": "Balanced", "index": 3},
+    "DLSS_D": true,
+    "RayTracedPathTracing": true,
+    "FrameGeneration": {"value": "Off", "index": 0},
+    "DLSSFrameGen": false,
+    "ReflexMode": "Enabled"
+  },
+  "optiscaler": {
+    "Log": {
+      "LogLevel": 2,
+      "LogToFile": "true"
+    },
+    "DlssNr": {
+      "Enabled": "true",
+      "Preset": 1,
+      "WorkingScale": 1.0,
+      "Passes": 1,
+      "VitEvery": 1,
+      "SpatialCompression": "false",
+      "DetailReuse": "false",
+      "EditCache": "false",
+      "KernelSet": "auto",
+      "FrameStats": "true",
+      "KernelProfile": "true"
+    }
+  }
+}
